@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T14:26:32.904663+08:00",
+  "generated_at": "2026-12-24T14:36:13.386194+08:00",
   "timezone": "Asia/Shanghai",
   "upstream": {
     "repo": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
     "branch": "release",
     "file": "sr_top500_banlist_ad.conf",
     "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_top500_banlist_ad.conf",
-    "build_time": "UTC 2026-12-22 23:02:29",
-    "sha256": "bb6d95aba800056127456dc2f55cb2238bfc0b5123db61256da2d7302077082b"
+    "build_time": "UTC 2026-12-23 23:02:25",
+    "sha256": "93f5dbe101d5adb166549d86fe67ebe4bd16f5fd5d5794f6e018a65d3c1a6d3d"
   },
   "counts": {
-    "total_lines_including_final": 88916,
-    "rules_excluding_final": 88915,
+    "total_lines_including_final": 88872,
+    "rules_excluding_final": 88871,
     "policies": {
-      "Reject": 59745,
+      "Reject": 59727,
       "DIRECT": 33,
-      "Proxy": 29137
+      "Proxy": 29111
     }
   },
   "injected": {
@@ -23,13 +23,13 @@
     "wechat_direct_rules": 33
   },
   "optimization": {
-    "upstream_rules": 90071,
+    "upstream_rules": 90053,
     "skipped_conflicts": 3,
     "skipped_whitelist": 0,
     "skipped_keywords": 1,
     "skipped_unsupported": 1,
     "duplicates_removed": 68,
-    "subsumed_removed": 1132
+    "subsumed_removed": 1158
   },
   "files": [
     "shadowrocket-wechat.conf",
